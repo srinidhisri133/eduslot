@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EduSlot | Available Faculty</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- College Header -->
+    <header class="college-header">
+        <div class="sku-logo-text">SKU</div>
+
+        <div class="college-details">
+            <h1>SRI KRISHNA</h1>
+            <h2>KNOWLEDGE FOUNDATION</h2>
+            <h3>DEEMED TO BE UNIVERSITY</h3>
+            <p>Under Section 3 of the UGC Act, 1956</p>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <!-- Results Heading -->
+        <section class="results-heading">
+            <span class="tagline">FACULTY AVAILABILITY PORTAL</span>
+            <h1>Available Faculty</h1>
+            <p>Smart Faculty Finder</p>
+        </section>
+
+        <!-- Selected Schedule -->
+        <section class="schedule-details">
+            <div>
+                <span>Selected Day Order</span>
+                <h3>Day Order {{ day_order }}</h3>
+            </div>
+
+            <div>
+                <span>Selected Period</span>
+                <h3>Period {{ hour }}</h3>
+            </div>
+        </section>
+
+        <!-- Faculty Count -->
+        <div class="availability-summary">
+            <h2>{{ available_faculty|length }} Faculty Available</h2>
+            <p>Faculty members free during the selected period.</p>
+        </div>
+
+        <!-- Faculty List -->
+        <section class="faculty-list">
+
+            {% if available_faculty %}
+
+                {% for faculty in available_faculty %}
+
+                <div class="faculty-card">
+                    <div class="faculty-icon">👨‍🏫</div>
+
+                    <div class="faculty-info">
+                        <h3>{{ faculty.faculty_name }}</h3>
+                        <p>{{ faculty.department }}</p>
+                    </div>
+
+                    <span class="available-status">Available</span>
+                </div>
+
+                {% endfor %}
+
+            {% else %}
+
+                <div class="no-faculty">
+                    <h2>No Faculty Available</h2>
+                    <p>No free faculty members found for this selection.</p>
+                </div>
+
+            {% endif %}
+
+        </section>
+
+        <!-- Back Button -->
+        <div class="back-home">
+            <a href="{{ url_for('home') }}" class="back-button">
+                ← Back to Home
+            </a>
+        </div>
+
+    </main>
+
+</body>
+</html>
