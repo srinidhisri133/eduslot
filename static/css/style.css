@@ -1,0 +1,1038 @@
+/* ==============================
+   GLOBAL STYLES
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #eef4ff, #f8faff, #e9f1ff);
+    color: #263449;
+    min-height: 100vh;
+}
+/* ==============================
+   COLLEGE HEADER
+================================ */
+.college-header {
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 22px 15px;
+    gap: 20px;
+    border-bottom: 4px solid #1761A8;
+    box-shadow: 0 4px 18px rgba(20, 65, 120, 0.08);
+}
+.sku-logo-text {
+    font-size: 75px;
+    font-weight: 800;
+    color: #1761A8;
+    letter-spacing: -4px;
+}
+.divider {
+    width: 3px;
+    height: 95px;
+    background: #b7c3d3;
+}
+.college-details h1 {
+    color: #E95B2A;
+    font-size: 32px;
+    font-weight: 800;
+}
+.college-details h2 {
+    color: #555;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+.college-details h3 {
+    color: #555;
+    font-size: 16px;
+}
+.college-details h3 span {
+    color: #E95B2A;
+}
+.college-details p {
+    color: #333;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 4px;
+}
+/* ==============================
+   MAIN CONTAINER
+================================ */
+.main-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 20px;
+}
+/* ==============================
+   HERO SECTION
+================================ */
+.hero {
+    text-align: center;
+    margin-bottom: 42px;
+}
+.tagline {
+    display: inline-block;
+    color: #1761A8;
+    background: #e0ecff;
+    padding: 9px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+.hero h1 {
+    font-size: 58px;
+    font-weight: 800;
+    color: #174b8c;
+    margin-bottom: 8px;
+    letter-spacing: -1px;
+}
+.hero h2 {
+    font-size: 23px;
+    color: #34445c;
+    margin-bottom: 14px;
+    font-weight: 600;
+}
+.hero p {
+    color: #687386;
+    font-size: 15px;
+    line-height: 1.8;
+}
+/* ==============================
+   SEARCH CARD
+================================ */
+.search-card {
+    background: rgba(255, 255, 255, 0.97);
+    max-width: 620px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(31, 73, 125, 0.12);
+    border: 1px solid #e5edf8;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.search-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 50px rgba(31, 73, 125, 0.16);
+}
+.search-card h2 {
+    text-align: center;
+    color: #174b8c;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+.card-description {
+    text-align: center;
+    color: #7a8494;
+    font-size: 14px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+/* ==============================
+   FORM
+================================ */
+.form-group {
+    margin-bottom: 23px;
+}
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #34445c;
+    margin-bottom: 10px;
+}
+.form-group select {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #d8e1ef;
+    border-radius: 10px;
+    background: #f8faff;
+    font-size: 15px;
+    color: #34445c;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+.form-group select:hover {
+    border-color: #1761A8;
+}
+.form-group select:focus {
+    border-color: #1761A8;
+    box-shadow: 0 0 0 4px rgba(23, 97, 168, 0.12);
+    background: white;
+}
+/* ==============================
+   SEARCH BUTTON
+================================ */
+.search-card button {
+    width: 100%;
+    padding: 17px;
+    background: linear-gradient(135deg, #1761A8, #174b8c);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: all 0.3s ease;
+}
+.search-card button:hover {
+    background: linear-gradient(135deg, #103767, #123e78);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(23, 75, 140, 0.25);
+}
+/* ==============================
+   FOOTER
+================================ */
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    color: #7a8494;
+    font-size: 13px;
+    margin-top: 20px;
+}
+/* ==============================
+   MOBILE RESPONSIVE
+================================ */
+@media (max-width: 600px) {
+    .college-header {
+        gap: 10px;
+        padding: 18px 8px;
+    }
+    .sku-logo-text {
+        font-size: 45px;
+        letter-spacing: -3px;
+    }
+    .divider {
+        height: 72px;
+    }
+    .college-details h1 {
+        font-size: 19px;
+    }
+    .college-details h2 {
+        font-size: 11px;
+    }
+    .college-details h3 {
+        font-size: 10px;
+    }
+    .college-details p {
+        font-size: 8px;
+    }
+    .main-container {
+        padding: 45px 16px;
+    }
+    .hero h1 {
+        font-size: 43px;
+    }
+    .hero h2 {
+        font-size: 18px;
+    }
+    .hero p {
+        font-size: 13px;
+    }
+    .search-card {
+        padding: 28px 21px;
+        border-radius: 16px;
+    }
+    .search-card h2 {
+        font-size: 21px;
+    }
+    .form-group select {
+        padding: 14px;
+    }
+    .search-card button {
+        padding: 15px;
+        font-size: 14px;
+    }
+}
+@media (max-width: 380px) {
+    .sku-logo-text {
+        font-size: 37px;
+    }
+    .college-details h1 {
+        font-size: 16px;
+    }
+    .college-details h2 {
+        font-size: 9px;
+    }
+    .college-details h3 {
+        font-size: 8px;
+    }
+}
+/* Attractive EduSlot Hero Section */
+
+.hero {
+    text-align: center;
+    margin-bottom: 42px;
+    padding: 20px 15px;
+}
+
+.tagline {
+    display: inline-block;
+    background: linear-gradient(135deg, #dceaff, #edf4ff);
+    color: #174b8c;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    border: 1px solid #c7dcfa;
+}
+
+.hero h1 {
+    font-size: 65px;
+    font-weight: 900;
+    background: linear-gradient(135deg, #174b8c, #2585d8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 8px;
+    letter-spacing: -2px;
+}
+
+.hero h2 {
+    font-size: 25px;
+    color: #263d5c;
+    font-weight: 650;
+    margin-bottom: 18px;
+}
+
+.department-name {
+    display: inline-block;
+    background: white;
+    color: #53677f;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #e0e9f5;
+    box-shadow: 0 4px 15px rgba(30, 70, 120, 0.07);
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .department-name {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+}
+/* =================================
+   PREMIUM SEARCH CARD DESIGN
+================================= */
+
+.search-card {
+    max-width: 620px;
+    margin: 35px auto;
+    padding: 42px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid #dce8f7;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(23, 75, 140, 0.12);
+    transition: all 0.3s ease;
+}
+
+.search-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 45px rgba(23, 75, 140, 0.18);
+}
+
+.search-card h2 {
+    text-align: center;
+    color: #174b8c;
+    font-size: 26px;
+    font-weight: 750;
+    margin-bottom: 12px;
+}
+
+.card-description {
+    text-align: center;
+    color: #77869a;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+/* Form Labels */
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    color: #263d5c;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 11px;
+}
+
+/* Dropdown Design */
+
+.form-group select {
+    width: 100%;
+    padding: 16px 18px;
+    background: #f7faff;
+    color: #34445c;
+    border: 1.5px solid #dce5f1;
+    border-radius: 12px;
+    font-size: 15px;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.form-group select:hover {
+    border-color: #1761A8;
+    background: #ffffff;
+}
+
+.form-group select:focus {
+    border-color: #1761A8;
+    box-shadow: 0 0 0 4px rgba(23, 97, 168, 0.12);
+    background: #ffffff;
+}
+
+/* Premium Search Button */
+
+.search-card button {
+    width: 100%;
+    padding: 17px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #1761A8, #174b8c);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.search-card button:hover {
+    background: linear-gradient(135deg, #2585d8, #103767);
+    transform: translateY(-3px);
+    box-shadow: 0 9px 22px rgba(23, 75, 140, 0.25);
+}
+
+.search-card button:active {
+    transform: scale(0.98);
+}
+
+/* Mobile Design */
+
+@media (max-width: 600px) {
+    .search-card {
+        padding: 28px 20px;
+        margin: 25px auto;
+        border-radius: 17px;
+    }
+
+    .search-card h2 {
+        font-size: 22px;
+    }
+
+    .form-group select {
+        padding: 14px;
+    }
+}
+/* =================================
+   RESULTS PAGE DESIGN
+================================= */
+
+.results-container {
+    max-width: 900px;
+}
+
+.results-card {
+    max-width: 780px;
+}
+
+.results-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.result-tag {
+    display: inline-block;
+    background: #e5efff;
+    color: #174b8c;
+    padding: 9px 18px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.results-heading h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.results-heading p {
+    color: #7a8494;
+    font-size: 14px;
+}
+
+/* Schedule Details */
+
+.schedule-details {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.schedule-item {
+    flex: 1;
+    background: #f1f6ff;
+    border: 1px solid #dce8f8;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.schedule-item span {
+    color: #718198;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.schedule-item h3 {
+    color: #174b8c;
+    font-size: 23px;
+    margin-top: 7px;
+}
+
+/* Faculty Count */
+
+.faculty-count {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #eaf7f0;
+    color: #176b43;
+    padding: 17px 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.faculty-count strong {
+    font-size: 25px;
+}
+
+/* Faculty Cards */
+
+.faculty-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.faculty-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: #ffffff;
+    border: 1px solid #e1eaf5;
+    border-radius: 13px;
+    padding: 18px;
+    transition: 0.3s ease;
+}
+
+.faculty-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(23, 75, 140, 0.12);
+    border-color: #9bbce8;
+}
+
+.faculty-icon {
+    background: #e8f1ff;
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.faculty-info h3 {
+    color: #174b8c;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.faculty-info p {
+    color: #718096;
+    font-size: 12px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+/* No Faculty Message */
+
+.no-faculty {
+    text-align: center;
+    background: #fff5f3;
+    padding: 28px;
+    border-radius: 12px;
+    color: #a94438;
+    margin-bottom: 20px;
+}
+
+.no-faculty p {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* Back Button */
+
+.back-home-btn {
+    display: block;
+    width: fit-content;
+    margin: 28px auto 0;
+    padding: 13px 25px;
+    background: #174b8c;
+    color: white;
+    text-decoration: none;
+    border-radius: 9px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.back-home-btn:hover {
+    background: #103767;
+    transform: translateY(-2px);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .results-card {
+        padding: 25px 18px;
+    }
+
+    .results-heading h2 {
+        font-size: 22px;
+    }
+
+    .schedule-details {
+        gap: 10px;
+    }
+
+    .faculty-list {
+        grid-template-columns: 1fr;
+    }
+
+    .faculty-card {
+        padding: 15px;
+    }
+
+    .faculty-count {
+        padding: 14px;
+    }
+}
+/* HOW IT WORKS */
+
+.how-it-works,
+.features-section {
+    margin-top: 75px;
+    text-align: center;
+}
+
+.section-heading span {
+    color: #1761A8;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: #174b8c;
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #718096;
+    font-size: 14px;
+}
+
+.steps-container,
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 32px;
+}
+
+.step-card,
+.feature-card {
+    background: white;
+    padding: 30px 22px;
+    border: 1px solid #e1eaf5;
+    border-radius: 16px;
+    box-shadow: 0 7px 22px rgba(23, 75, 140, 0.07);
+    transition: 0.3s ease;
+}
+
+.step-card:hover,
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(23, 75, 140, 0.13);
+}
+
+.step-number {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5efff;
+    color: #1761A8;
+    border-radius: 50%;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.step-card h3,
+.feature-card h3 {
+    color: #174b8c;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.step-card p,
+.feature-card p {
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.feature-icon {
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+    .steps-container,
+    .features-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .how-it-works,
+    .features-section {
+        margin-top: 50px;
+    }
+}
+/* =================================
+   PROFESSIONAL FOOTER
+================================= */
+
+.main-footer {
+    background: linear-gradient(135deg, #123b70, #174b8c);
+    color: white;
+    margin-top: 80px;
+    text-align: center;
+    padding: 45px 20px 0;
+}
+
+.footer-content h2 {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.footer-content h3 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #d8e8ff;
+    margin-bottom: 18px;
+}
+
+.footer-content p {
+    font-size: 14px;
+    color: #e1ebf8;
+    line-height: 1.8;
+}
+
+.footer-content .college-footer {
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin-top: 30px;
+    padding: 18px 10px;
+}
+
+.footer-bottom p {
+    font-size: 12px;
+    color: #d8e8ff;
+}
+
+/* Mobile Footer */
+
+@media (max-width: 600px) {
+    .main-footer {
+        padding-top: 35px;
+        margin-top: 50px;
+    }
+
+    .footer-content h2 {
+        font-size: 26px;
+    }
+
+    .footer-content h3 {
+        font-size: 14px;
+    }
+
+    .footer-content p {
+        font-size: 12px;
+    }
+}
+/* =================================
+   FINAL RESPONSIVE IMPROVEMENTS
+================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .main-container {
+        padding: 45px 25px;
+    }
+
+    .steps-container,
+    .features-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .faculty-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .college-header {
+        width: 100%;
+        gap: 9px;
+        padding: 16px 8px;
+    }
+
+    .college-details {
+        min-width: 0;
+    }
+
+    .college-details h1 {
+        font-size: 18px;
+    }
+
+    .college-details h2 {
+        font-size: 10px;
+    }
+
+    .college-details h3 {
+        font-size: 9px;
+    }
+
+    .college-details p {
+        font-size: 8px;
+    }
+
+    .main-container {
+        padding: 35px 14px;
+    }
+
+    .hero {
+        padding: 15px 5px;
+    }
+
+    .hero h1 {
+        font-size: 44px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .department-name {
+        max-width: 100%;
+    }
+
+    .search-card {
+        width: 100%;
+        padding: 25px 18px;
+    }
+
+    .steps-container,
+    .features-container,
+    .faculty-list {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule-details {
+        flex-direction: column;
+    }
+
+    .faculty-card {
+        width: 100%;
+    }
+
+    .main-footer {
+        padding: 30px 12px 0;
+    }
+
+    .footer-content h2 {
+        font-size: 24px;
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 380px) {
+
+    .sku-logo-text {
+        font-size: 34px;
+    }
+
+    .college-header {
+        gap: 7px;
+    }
+
+    .college-details h1 {
+        font-size: 15px;
+    }
+
+    .college-details h2 {
+        font-size: 8px;
+    }
+
+    .college-details h3 {
+        font-size: 7px;
+    }
+
+    .college-details p {
+        font-size: 7px;
+    }
+
+    .faculty-card {
+        padding: 13px;
+    }
+}
+/* Mobile Center Alignment Fix */
+@media (max-width: 600px) {
+
+    .main-container {
+        width: 100%;
+        margin: 0 auto;
+        padding: 30px 18px;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    .hero {
+        width: 100%;
+        margin: 0 auto 35px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .department-name {
+        text-align: center;
+        margin: 15px auto 0;
+    }
+
+    .search-card {
+        width: 100%;
+        margin: 0 auto;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}
+@media (max-width: 600px) {
+
+    .hero {
+        margin-bottom: 20px !important;
+    }
+
+    .department-name {
+        margin-bottom: 15px !important;
+    }
+
+    .search-card {
+        margin-top: 15px !important;
+    }
+
+}
+/* Compact Day Order and Period Cards */
+.schedule-details {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    flex-direction: unset !important;
+}
+
+.schedule-details > * {
+    min-width: 0;
+    min-height: 110px;
+    padding: 18px 10px !important;
+    margin: 0 !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+@media (max-width: 400px) {
+    .schedule-details > * {
+        min-height: 95px;
+        padding: 14px 6px !important;
+    }
+}
