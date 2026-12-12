@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EduSlot | Faculty Availability</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- College Header -->
+    <header class="college-header">
+
+        <div class="sku-logo-text">SKU</div>
+
+        <div class="divider"></div>
+
+        <div class="college-details">
+            <h1>SRI KRISHNA</h1>
+            <h2>KNOWLEDGE FOUNDATION</h2>
+            <h3>DEEMED TO BE <span>UNIVERSITY</span></h3>
+            <p>Under Section 3 of the UGC Act, 1956</p>
+        </div>
+
+    </header>
+
+    <!-- Main Section -->
+    <main class="main-container">
+
+        <section class="hero">
+
+    <span class="tagline">FACULTY AVAILABILITY PORTAL</span>
+
+    <h1>EduSlot</h1>
+
+    <h2>Smart Faculty Finder</h2>
+
+    <p class="department-name">
+        Department of Computer Science and Software Systems
+    </p>
+
+</section>
+
+        <!-- Search Card -->
+        <section class="search-card">
+
+            <h2>Find Available Faculty</h2>
+
+            <p class="card-description">
+                Select your academic schedule to view available faculty.
+            </p>
+
+            <form action="/search" method="POST">
+
+                <div class="form-group">
+                    <label>Day Order</label>
+
+                    <select name="day_order" required>
+                        <option value="">Select Day Order</option>
+                        <option value="1">Day Order 1</option>
+                        <option value="2">Day Order 2</option>
+                        <option value="3">Day Order 3</option>
+                        <option value="4">Day Order 4</option>
+                        <option value="5">Day Order 5</option>
+                        <option value="6">Day Order 6</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Hour</label>
+
+                    <select name="hour" required>
+    <option value="">Select Period</option>
+    <option value="1">Period I</option>
+    <option value="2">Period II</option>
+    <option value="3">Period III</option>
+    <option value="4">Period IV</option>
+    <option value="5">Period V</option>
+</select>
+                </div>
+
+                <button type="submit">
+                    Find Available Faculty →
+                </button>
+
+            </form>
+
+        </section>
+<!-- How It Works Section -->
+
+<section class="how-it-works">
+
+    <div class="section-heading">
+        <span>OUR PROCESS</span>
+        <h2>How EduSlot Works</h2>
+        <p>Find available faculty members in three simple steps.</p>
+    </div>
+
+    <div class="steps-container">
+
+        <div class="step-card">
+            <div class="step-number">01</div>
+            <h3>Select Day Order</h3>
+            <p>Choose your preferred academic Day Order.</p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">02</div>
+            <h3>Select Period</h3>
+            <p>Choose the period for which you need faculty availability.</p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">03</div>
+            <h3>View Available Faculty</h3>
+            <p>Instantly view faculty members available for your selection.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Features Section -->
+
+<section class="features-section">
+
+    <div class="section-heading">
+        <span>WHY EDUSLOT</span>
+        <h2>Designed for Easy Access</h2>
+    </div>
+
+    <div class="features-container">
+
+        <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Quick Search</h3>
+            <p>Find available faculty members quickly.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">📅</div>
+            <h3>Timetable Based</h3>
+            <p>Availability is identified using the stored faculty timetable.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">📱</div>
+            <h3>Easy Access</h3>
+            <p>Access EduSlot easily through your mobile or computer.</p>
+        </div>
+
+    </div>
+
+</section>
+    </main>
+
+    <!-- Professional Footer -->
+
+<!-- Professional Footer -->
+
+<footer class="main-footer">
+
+    <div class="footer-content">
+
+        <h2>EduSlot</h2>
+
+        <h3>Smart Faculty Finder</h3>
+
+        <p>
+            Department of Computer Science and Software Systems
+        </p>
+
+        <p class="college-footer">
+            Sri Krishna Knowledge Foundation
+        </p>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 EduSlot. All Rights Reserved.</p>
+    </div>
+
+</footer>
+</body>
+</html>
